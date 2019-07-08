@@ -1,5 +1,3 @@
-### Welcome to Project Alice
-
 ## What is Project Alice
 
 Project Alice is an idea bord around 2015 by Psycho. It evolved ever since and really took of when discovering [snips.ai](www.snips.ai)
