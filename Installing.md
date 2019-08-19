@@ -16,3 +16,9 @@ It's pretty simple!
 The installer will guide you through the install process. Note that for now, the installer only support main unit installing and we are working on a better, more polished experience. Installing will take time! We are installing many different things and especially Python 3.7. You do not need to optimize it when the question comes! For the time being, do no install snips-google-asr as it is deprecated by Snips and will most likely be removed. We are working on oour own solution.
 
 While the installer is working, take a tour to [https://console.snips.ai](https://console.snips.ai), create yourself an (new) account. Keep the login, password and username in mind, Alice needs to know them! If you intend to use Google Wavenet or Amazon Polly for a better voice experience, you will need to create accounts on the respective websites and enable the apis.
+
+
+### Easy install
+- Download our prefabricated Raspbian stretch image
+ - This image has nothing more than Python 3.7 preinstalled along with ProjectAlice
+ - User is "pi" and password is "umbrella"
