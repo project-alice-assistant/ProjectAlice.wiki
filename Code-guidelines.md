@@ -3,12 +3,14 @@
 Yes, we will enforce it and won't accept Pull Requests that don't follow them! We do not follow PEP8 and
 
 - **We use tabs and not spaces for indentation**
+- Private class variables are prefixed with an underscore
+- Private methods are prefixed with an underscore
 - We use lower camelCase for variables, not underscoring: self._myVariableName
 - We use CAPITAL and underscores for class static vars or final vars: LIGHT_SPEED = 299792458
-- Class names are upper CamelCase
+- We use upper CamelCase for class names
 - We use 2 spaces arount methods
-- We strong type method variables
-- We strong type method returns. Return -> None is not mendatory
+- We strong typed method variables
+- We strong typed method returns. Return -> None is not mendatory
 - We speak english
 - We use properties getters and setters, not getters and setters
 - We really care for anti patterns: https://docs.quantifiedcode.com/python-anti-patterns/
@@ -32,7 +34,7 @@ class FooBar(baz):
     LIGHT_SPEED = 299792458
 
     def __init__(self, name: str)
-        self._name = name
+        self._name = name # private var
         self._bar = list() # Don't init with []
         super().__init__(name) # Python 3 doesn't take args for super
 
@@ -45,11 +47,18 @@ class FooBar(baz):
         return foo + bar
 
 
+    # Private method
+    def _privateMethod(self, foo: str = 'bar') -> str:
+        return foo.title()
+
+
+    # Python getter
     @property
     def name(self) -> str
         return self._name
 
 
+    # Python setter
     @name.setter
     def name(self, string: str)
         # The temptation to use str for the var name is big, but never shadow builtins
