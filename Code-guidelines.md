@@ -1,21 +1,21 @@
 ### An intro to our code style
 
-Yes, we will enforce it and won't accept Pull Requests that don't follow them! We do not follow PEP8 and
+Yes, we will enforce it and won't accept Pull Requests that don't follow them! We do not follow PEP rules of engagement and
 
 - **We use tabs and not spaces for indentation**
-- Private class variables are prefixed with an underscore
-- Private methods are prefixed with an underscore
+- We prefix private class variables with an underscore
+- We prefix private methods with an underscore
 - We use lower camelCase for variables, not underscoring: self._myVariableName
 - We use CAPITAL and underscores for class static vars or final vars: LIGHT_SPEED = 299792458
 - We use upper CamelCase for class names
-- We use 2 spaces arount methods
-- We strong typed method variables
-- We strong typed method returns. Return -> None is not mendatory
-- We speak english
+- We use 2 spaces around methods
+- We strong type method variables
+- We strong type method returns. Return '-> None' is not mandatory
+- We speak English
 - We use properties getters and setters, not getters and setters
 - We really care for anti patterns: https://docs.quantifiedcode.com/python-anti-patterns/
 - Python 2 is dead
-- Init dicts and lists with dict() and list() and not with {} and []
+- Init dictionaries and lists with dict() and list() and not with {} and []
 
 
 ### Don'ts
