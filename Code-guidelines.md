@@ -25,7 +25,6 @@ Yes, we will enforce it and won't accept Pull Requests that don't follow them! W
 
 Here's an exemple
 ```python
-# -*- coding: utf-8 -*-
 import foo
 from bar import baz
 
