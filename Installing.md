@@ -22,3 +22,94 @@ While the installer is working, take a tour to [https://console.snips.ai](https:
 - Download our prefabricated Raspbian stretch image
  - This image has nothing more than Python 3.7 preinstalled along with ProjectAlice
  - User is "pi" and password is "umbrella"
+- Flash the image to your SD card
+- Create a file on boot, name it "ProjectAlice.yaml"
+- Paste the following content:
+
+```yaml
+---
+################################################
+#                                              #
+#       Project Alice quick install file       #
+#                                              #
+# Edit the content of  this file to your needs #
+# and   place   it in  /boot/projectalice.yaml #
+# after   flashing  your  sd  card   with  our #
+# Project Alice image.                         #
+#                                              #
+# Upon  first  boot  Alice  will perform  some #
+# updates and configure according to this file #
+#                                              #
+################################################
+
+# If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to true
+forceRewrite: false
+
+# Base configs
+wifiNetworkName: 
+wifiWPAPass: 
+wifiCountryCode: CH
+
+deviceName: default
+soundPlaybackAndRecordEnabled: true
+
+
+# Connection
+mqttHost: localhost
+mqttPort: 1883
+snipsConsoleLogin: 
+snipsConsolePassword: 
+intentsOwner: # Your Snips registered nickname
+
+# hardware - Turn only one to true!
+audioHardware:
+    usbMic:             false
+    respeaker2:         false
+    respeaker4:         false
+    respeaker7:         false
+    respeakerCoreV2:    false
+    googleAIY:          false
+    googleAIY2:         false
+    matrixCreator:      false
+    matrixVoice:        false
+
+# Capture
+micSampleRate: 44100
+micChannels: 1
+
+# System
+useSLC: true # Whether to install Snips Led Control or not. SLC is the best way to manage your device leds if you have any
+stayCompletlyOffline: false
+keepASROffline: false
+keepTTSOffline: false
+moduleAutoUpdate: true
+webInterfaceActive: false
+newDeviceBroadcastPort: 12354 # You should leave this by default, but who knows
+
+# Project Alice
+activeLanguage: en # 'en', 'fr' or 'de'. For more, we seek helpers ;-)
+activeCountryCode: US # The language country code
+baseCurrency: CHF
+baseUnits: metric # Either 'metric', 'kelvin' or 'imperial'
+enableDataStoring: true # Telemetry data, such as temperature, pressure, humidity and others depending on your sensors can be kept in an internal database for forecast or AI use
+autoPruneStoredData: 1000 # Set to max entries to keep, 0 to disable pruning
+probabilityTreshold: 0.5 # If an intent returns less confidence score than this it will be considered as not understood
+shortReplies: false # If set to true Alice will only answer with shorter answers, when available
+whisperWhenSleeping: true # If set to true Alice will whisper instead of using short answers when you are sleeping. Currently only available with Amazon TTS
+asr: snips # Either 'snips' or 'google'
+tts: amazon # Either 'pico', 'snips', 'mycroft', 'amazon' or 'google'
+ttsType: female
+ttsVoice: Joanna
+
+# Amazon Polly
+awsRegion: eu-central-1 # https://docs.aws.amazon.com/en_us/general/latest/gr/rande.html
+awsAccessKey: 
+awsSecretKey: 
+
+# Google
+# If you are using Google as ASR and/or TTS you need to create an account on their console and activate the API
+# for speech recognition and/or text to speech. Once activated, choose to create a service account and paste the
+# content of the file here
+googleServiceFile: {}
+
+...```
