@@ -106,6 +106,12 @@ awsRegion: eu-central-1 # https://docs.aws.amazon.com/en_us/general/latest/gr/ra
 awsAccessKey: 
 awsSecretKey: 
 
+# Github - Github limits the api calls to 60 per hour unless you create a token (free) for your account
+# Github is used to keep your modules up to date and install new ones as well as updating Project Alice
+# This is not mendatory but strongly recommanded https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line
+githubUsername: 
+githubToken: 
+
 # Google
 # If you are using Google as ASR and/or TTS you need to create an account on their console and activate the API
 # for speech recognition and/or text to speech. Once activated, choose to create a service account and paste the
