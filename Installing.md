@@ -73,6 +73,7 @@ audioHardware:
     googleAIY2:         false
     matrixCreator:      false
     matrixVoice:        false
+    aiy:                false
 
 # Capture
 micSampleRate: 44100
