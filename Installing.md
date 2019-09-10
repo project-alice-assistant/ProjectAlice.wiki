@@ -66,6 +66,7 @@ audioHardware:
     usbMic:             false
     respeaker2:         false
     respeaker4:         false
+    respeaker6:         false
     respeaker7:         false
     respeakerCoreV2:    false
     googleAIY:          false
