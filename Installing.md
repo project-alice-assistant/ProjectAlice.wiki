@@ -118,4 +118,5 @@ githubToken:
 # content of the file here
 googleServiceFile: {}
 
-...```
+...
+```
