@@ -60,6 +60,7 @@ mqttPort: 1883
 snipsConsoleLogin: 
 snipsConsolePassword: 
 intentsOwner: # Your Snips registered nickname
+snipsProjectId: #Leave blank for the first time. If you've been running Alice before you can find this id in your config.py
 
 # hardware - Turn only one to true!
 audioHardware:
