@@ -33,7 +33,7 @@ While the installer is working, take a tour to [https://console.snips.ai](https:
 #       Project Alice quick install file       #
 #                                              #
 # Edit the content of  this file to your needs #
-# and   place   it in  /boot/projectalice.yaml #
+# and   place   it in  /boot/ProjectAlice.yaml #
 # after   flashing  your  sd  card   with  our #
 # Project Alice image.                         #
 #                                              #
