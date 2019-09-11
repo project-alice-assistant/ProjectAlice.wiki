@@ -41,9 +41,15 @@ While the installer is working, take a tour to [https://console.snips.ai](https:
 # updates and configure according to this file #
 #                                              #
 ################################################
+#            DON'T CHANGE ME                   #
+version: 1.0
+################################################
 
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to true
 forceRewrite: false
+
+# By setting the next paramater to true, ProjectAlice will also install all the required dependencies
+doGroundInstall: false
 
 # Base configs
 wifiNetworkName: 
