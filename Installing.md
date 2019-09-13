@@ -42,31 +42,32 @@ While the installer is working, take a tour to [https://console.snips.ai](https:
 #                                              #
 ################################################
 #            DON'T CHANGE ME                   #
-version: 1.0
+version: 1.01
 ################################################
 
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to true
 forceRewrite: false
 
 # By setting the next paramater to true, ProjectAlice will also install all the required dependencies
-doGroundInstall: false
+doGroundInstall: true
 
 # Base configs
-wifiNetworkName: 
-wifiWPAPass: 
-wifiCountryCode: CH
+wifiNetworkName:
+wifiWPAPass:
+wifiCountryCode:
 
 deviceName: default
 soundPlaybackAndRecordEnabled: true
 
-
 # Connection
 mqttHost: localhost
 mqttPort: 1883
-snipsConsoleLogin: 
-snipsConsolePassword: 
-intentsOwner: # Your Snips registered nickname
-snipsProjectId: #Leave blank for the first time. If you've been running Alice before you can find this id in your config.py
+snipsConsoleLogin:
+snipsConsolePassword:
+snipsProjectId:
+
+# Your Snips registered nickname
+intentsOwner:
 
 # hardware - Turn only one to true!
 audioHardware:
@@ -87,45 +88,69 @@ micSampleRate: 44100
 micChannels: 1
 
 # System
-useSLC: true # Whether to install Snips Led Control or not. SLC is the best way to manage your device leds if you have any
+# Whether to install Snips Led Control or not. SLC is the best way to manage your device leds if you have any
+useSLC: true
 stayCompletlyOffline: false
 keepASROffline: false
 keepTTSOffline: false
 moduleAutoUpdate: true
 webInterfaceActive: false
-newDeviceBroadcastPort: 12354 # You should leave this by default, but who knows
+
+# You should leave this by default, but who knows
+newDeviceBroadcastPort: 12354 
 
 # Project Alice
-activeLanguage: en # 'en', 'fr' or 'de'. For more, we seek helpers ;-)
-activeCountryCode: US # The language country code
+# 'en', 'fr' or 'de'. For more, we seek helpers ;-)
+activeLanguage: en
+
+# The language country code
+activeCountryCode: US
+
 baseCurrency: CHF
-baseUnits: metric # Either 'metric', 'kelvin' or 'imperial'
-enableDataStoring: true # Telemetry data, such as temperature, pressure, humidity and others depending on your sensors can be kept in an internal database for forecast or AI use
-autoPruneStoredData: 1000 # Set to max entries to keep, 0 to disable pruning
-probabilityTreshold: 0.5 # If an intent returns less confidence score than this it will be considered as not understood
-shortReplies: false # If set to true Alice will only answer with shorter answers, when available
-whisperWhenSleeping: true # If set to true Alice will whisper instead of using short answers when you are sleeping. Currently only available with Amazon TTS
-asr: snips # Either 'snips' or 'google'
-tts: amazon # Either 'pico', 'snips', 'mycroft', 'amazon' or 'google'
+
+# Either 'metric', 'kelvin' or 'imperial'
+baseUnits: metric
+
+# Telemetry data, such as temperature, pressure, humidity and others depending on your sensors can be kept in your internal database for forecast or AI use
+enableDataStoring: true
+
+# Set to max entries to keep, 0 to disable pruning
+autoPruneStoredData: 1000
+
+# If an intent returns less confidence score than this it will be considered as not understood
+probabilityTreshold: 0.5
+
+# If set to true Alice will only answer with shorter answers, when available
+shortReplies: false
+
+# If set to true Alice will whisper instead of using short answers when you are sleeping. Currently only available with Amazon TTS
+whisperWhenSleeping: true
+
+# Either 'snips' or 'google'
+asr: snips
+
+# Either 'pico', 'snips', 'mycroft', 'amazon' or 'google'
+tts: amazon
+
 ttsType: female
 ttsVoice: Joanna
 
 # Amazon Polly
-awsRegion: eu-central-1 # https://docs.aws.amazon.com/en_us/general/latest/gr/rande.html
-awsAccessKey: 
-awsSecretKey: 
+# https://docs.aws.amazon.com/en_us/general/latest/gr/rande.html
+awsRegion: eu-central-1
+awsAccessKey:
+awsSecretKey:
 
 # Github - Github limits the api calls to 60 per hour unless you create a token (free) for your account
 # Github is used to keep your modules up to date and install new ones as well as updating Project Alice
 # This is not mendatory but strongly recommanded https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line
-githubUsername: 
-githubToken: 
+githubUsername:
+githubToken:
 
 # Google
 # If you are using Google as ASR and/or TTS you need to create an account on their console and activate the API
 # for speech recognition and/or text to speech. Once activated, choose to create a service account and paste the
 # content of the file here
 googleServiceFile: {}
-
 ...
 ```
