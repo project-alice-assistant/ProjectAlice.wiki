@@ -27,7 +27,7 @@ There are for now 2 install methods and the fastest is the image download + flas
 #                                              #
 ################################################
 #            DON'T CHANGE ME                   #
-version: 1.01
+version: 1.02
 ################################################
 
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to true
@@ -66,7 +66,6 @@ audioHardware:
     googleAIY2:         false
     matrixCreator:      false
     matrixVoice:        false
-    aiy:                false
 
 # Capture
 micSampleRate: 44100
