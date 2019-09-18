@@ -6,7 +6,7 @@ There are for now 2 install methods and the fastest is the image download + flas
 - Download our prefabricated Raspbian stretch image: [Download](https://projectalice.ch/ProjectAliceImages/20190918-ProjectAlice-MainUnit-Stretch-shrunk.zip)
  - This image has nothing more than Python 3.7 preinstalled along with ProjectAlice and its dependencies
  - User is "pi" and password is "umbrella"
- - If you wonder what's installed: https://github.com/project-alice-powered-by-snips/ProjectAlice/wiki/What's-pre-installed
+ - If you wonder what's installed: [Wiki](https://github.com/project-alice-powered-by-snips/ProjectAlice/wiki/What's-pre-installed)
 - Flash the image to your SD card
 - **do not place any wpa_supplicant.conf or ssh file in boot**
 - Create a file on /boot, name it "ProjectAlice.yaml"
