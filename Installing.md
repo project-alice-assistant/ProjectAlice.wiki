@@ -30,11 +30,11 @@ There are for now 2 install methods and the fastest is the image download + flas
 version: 1.02
 ################################################
 
-# If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to true
-forceRewrite: false
+# If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to yes
+forceRewrite: no
 
-# By setting the next paramater to true, ProjectAlice will also install all the required dependencies
-doGroundInstall: false
+# By setting the next paramater to yes, ProjectAlice will also install all the required dependencies
+doGroundInstall: yes
 
 # Base configs
 wifiNetworkName:
@@ -42,7 +42,7 @@ wifiWPAPass:
 wifiCountryCode:
 
 deviceName: default
-soundPlaybackAndRecordEnabled: true
+soundPlaybackAndRecordEnabled: yes
 
 # Connection
 mqttHost: localhost
@@ -54,18 +54,18 @@ snipsProjectId:
 # Your Snips registered nickname
 intentsOwner:
 
-# hardware - Turn only one to true!
+# hardware - Turn only one to yes!
 audioHardware:
-    usbMic:             false
-    respeaker2:         false
-    respeaker4:         false
-    respeaker6MicArray: false
-    respeaker7:         false
-    respeakerCoreV2:    false
-    googleAIY:          false
-    googleAIY2:         false
-    matrixCreator:      false
-    matrixVoice:        false
+    usbMic:             no
+    respeaker2:         no
+    respeaker4:         no
+    respeaker6MicArray: no
+    respeaker7:         no
+    respeakerCoreV2:    no
+    googleAIY:          no
+    googleAIY2:         no
+    matrixCreator:      no
+    matrixVoice:        no
 
 # Capture
 micSampleRate: 44100
@@ -73,12 +73,12 @@ micChannels: 1
 
 # System
 # Whether to install Snips Led Control or not. SLC is the best way to manage your device leds if you have any
-useSLC: true
-stayCompletlyOffline: false
-keepASROffline: false
-keepTTSOffline: false
-moduleAutoUpdate: true
-webInterfaceActive: false
+useSLC: yes
+stayCompletlyOffline: no
+keepASROffline: no
+keepTTSOffline: no
+moduleAutoUpdate: yes
+webInterfaceActive: no
 
 # You should leave this by default, but who knows
 newDeviceBroadcastPort: 12354 
@@ -96,7 +96,7 @@ baseCurrency: CHF
 baseUnits: metric
 
 # Telemetry data, such as temperature, pressure, humidity and others depending on your sensors can be kept in your internal database for forecast or AI use
-enableDataStoring: true
+enableDataStoring: yes
 
 # Set to max entries to keep, 0 to disable pruning
 autoPruneStoredData: 1000
@@ -104,11 +104,11 @@ autoPruneStoredData: 1000
 # If an intent returns less confidence score than this it will be considered as not understood
 probabilityTreshold: 0.5
 
-# If set to true Alice will only answer with shorter answers, when available
-shortReplies: false
+# If set to yes Alice will only answer with shorter answers, when available
+shortReplies: no
 
-# If set to true Alice will whisper instead of using short answers when you are sleeping. Currently only available with Amazon TTS
-whisperWhenSleeping: true
+# If set to yes Alice will whisper instead of using short answers when you are sleeping. Currently only available with Amazon TTS
+whisperWhenSleeping: yes
 
 # Either 'snips' or 'google'
 asr: snips
@@ -136,6 +136,7 @@ githubToken:
 # for speech recognition and/or text to speech. Once activated, choose to create a service account and paste the
 # content of the file here
 googleServiceFile: {}
+
 ...
 ```
 
