@@ -1,11 +1,12 @@
 ### WARNING --- This is an alpha release! It is subject to major changes and the target audiance is people with some knowledge of their devices, coding and basic stuff! ---
 
-There are for now 2 install methods and the fastest is the image download + flashing. The other one is a manual download and install
+There are for now 2 install methods and the fastest is the image download + flashing. The other one is a manual download and install.
 
 ### Flashing
-- Download our prefabricated Raspbian stretch image
+- Download our prefabricated Raspbian stretch image: [Download](https://projectalice.ch/ProjectAliceImages/20190918-ProjectAlice-MainUnit-Stretch-shrunk.zip)
  - This image has nothing more than Python 3.7 preinstalled along with ProjectAlice and its dependencies
  - User is "pi" and password is "umbrella"
+ - If you wonder what's installed: https://github.com/project-alice-powered-by-snips/ProjectAlice/wiki/What's-pre-installed
 - Flash the image to your SD card
 - **do not place any wpa_supplicant.conf or ssh file in boot**
 - Create a file on /boot, name it "ProjectAlice.yaml"
