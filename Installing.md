@@ -155,9 +155,11 @@ This method has been long used but still requires some fixing and fiddling. It t
 - SSH to your device. For windows users, I do recommend Kitty, a Putty brother with auto reconnection and login: http://www.9bis.net/kitty/?page=Download
 - Setup your raspberry: `sudo raspi-config`: Change the password, set your timezone, expand your main partition, enable SPI and I2C, force the audio on 3.5mm jack if needed.
 - Install git: `sudo aptitude install -y git`
-- Get the latest Project Alice installer: `wget modules.projectalice.ch/Installer -O ~/painstaller.sh
+- Git clone the installer to /home/pi `https://github.com/project-alice-powered-by-snips/ProjectAliceInstaller`
+- run install.sh
+(- Get the latest Project Alice installer: `wget modules.projectalice.ch/Installer -O ~/painstaller.sh
 - Make it executable: `sudo chmod +x painstaller.sh`
-- Run it! `sudo ./painstaller.sh`
+- Run it! `sudo ./painstaller.sh`)
 
 The installer will guide you through the install process. Note that for now, the installer only support main unit installing and we are working on a better, more polished experience. Installing will take time! We are installing many different things and especially Python 3.7. You do not need to optimize it when the question comes! For the time being, do no install snips-google-asr as it is deprecated by Snips and will most likely be removed. We are working on oour own solution.
 
