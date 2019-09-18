@@ -34,7 +34,7 @@ version: 1.02
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to yes
 forceRewrite: no
 
-# By setting the next paramater to yes, ProjectAlice will also install all the required dependencies
+# By setting the next paramater to yes, ProjectAlice will also install all the required dependencies. Not required when downloading the preinstalled image!
 doGroundInstall: yes
 
 # Base configs
@@ -144,6 +144,8 @@ googleServiceFile: {}
 - Configure it according to your informations and needs
 - Save it, unplug your sd, plug it in your raspberry pi and power up your raspberry.
 - Alice should boot by herself and connect to your wifi, update, configure and start. This may take a while, so do you unplug until she has spoken to you! We haven't yet made a monitoring tool for advancement, but if it goes behond 10 minutes, you may want to ssh to your raspberry and check what's going on in the Alice logs `tail -n 250 /home/pi/ProjectAlice/var/logs/logs.log`
+
+**Pro-tip:** Just before powering up your raspberry, go to your router interface, usually on 192.168.1.1 (or 192.168.0.1) and check your wifi connected devices. You should see your raspberry connecting with the hostname "ProjectAlice". Get the ip and ssh to your raspberry. Not that due to several reboots, it might fail if you try to connect while it is rebooting. Once connected, check what's going on by typing `tail -f ProjectAlice/var/logs/logs.log`
 
 
 ### Install method
