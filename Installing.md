@@ -2,7 +2,7 @@
 
 There are for now 2 install methods and the fastest is the image download + flashing. The other one is a manual download and install.
 
-### Flashing
+### The Flashing method
 - Download our prefabricated Raspbian stretch image: [Download](https://projectalice.ch/ProjectAliceImages/20190918-ProjectAlice-MainUnit-Stretch-shrunk.zip)
  - This image has nothing more than Python 3.7 preinstalled along with ProjectAlice and its dependencies
  - User is "pi" and password is "umbrella"
@@ -147,8 +147,10 @@ googleServiceFile: {}
 
 **Pro-tip:** Just before powering up your raspberry, go to your router interface, usually on 192.168.1.1 (or 192.168.0.1) and check your wifi connected devices. You should see your raspberry connecting with the hostname "ProjectAlice". Get the ip and ssh to your raspberry. Not that due to several reboots, it might fail if you try to connect while it is rebooting. Once connected, check what's going on by typing `tail -f ProjectAlice/var/logs/logs.log`
 
+------------------
 
-### Install method
+
+### The Installer method
 
 This method has been long used but still requires some fixing and fiddling. It takes much more time especially because it needs to compile python 3.7.
 
