@@ -116,10 +116,10 @@ whisperWhenSleeping: yes
 asr: snips
 
 # Either 'pico', 'snips', 'mycroft', 'amazon' or 'google'
-tts: amazon
+tts: pico
 
-ttsType: female
-ttsVoice: Joanna
+ttsType: male
+ttsVoice: en-US
 
 # Amazon Polly
 # https://docs.aws.amazon.com/en_us/general/latest/gr/rande.html
@@ -129,7 +129,7 @@ awsSecretKey:
 
 # Github - Github limits the api calls to 60 per hour unless you create a token (free) for your account
 # Github is used to keep your modules up to date and install new ones as well as updating Project Alice
-# This is not mendatory but strongly recommanded https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line
+# This is not mandatory but strongly recommended https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line
 githubUsername:
 githubToken:
 
