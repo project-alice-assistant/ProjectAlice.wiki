@@ -1,10 +1,10 @@
-### WARNING --- This is an alpha release! It is subject to major changes and the target audiance is people with some knowledge of their devices, coding and basic stuff! ---
+### WARNING --- This is an alpha release! It is subject to major changes and the target audience is people with some knowledge of their devices, coding and basic stuff! ---
 
 There are for now 2 install methods and the fastest is the image download + flashing. The other one is a manual download and install.
 
 ### The Flashing method
 - Download our prefabricated Raspbian stretch image: [Download](https://projectalice.ch/ProjectAliceImages/20190918-ProjectAlice-MainUnit-Stretch-shrunk.zip)
- - This image has nothing more than Python 3.7 preinstalled along with ProjectAlice and its dependencies
+ - This image has nothing more than Python 3.7 pre installed along with Project Alice and its dependencies
  - User is "pi" and password is "umbrella"
  - If you wonder what's installed: [Wiki](https://github.com/project-alice-powered-by-snips/ProjectAlice/wiki/What's-pre-installed)
 - Flash the image to your SD card
@@ -34,7 +34,7 @@ version: 1.02
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to yes
 forceRewrite: no
 
-# By setting the next paramater to yes, ProjectAlice will also install all the required dependencies. Not required when downloading the preinstalled image!
+# By setting the next parameter to yes, Project Alice will also install all the required dependencies. Not required when downloading the preinstalled image!
 doGroundInstall: yes
 
 # Base configs
@@ -146,7 +146,7 @@ googleServiceFile: {}
 - Save it, unplug your sd, plug it in your raspberry pi and power up your raspberry.
 - Alice should boot by herself and connect to your wifi, update, configure and start. This may take a while, so do not unplug until she has spoken to you! We haven't yet made a monitoring tool for advancement, but if it goes beyond 10 minutes, you may want to ssh to your raspberry and check what's going on in the Alice logs `tail -n 250 /home/pi/ProjectAlice/var/logs/logs.log`
 
-**Pro-tip:** Just before powering up your raspberry, go to your router interface, usually on 192.168.1.1 (or 192.168.0.1) and check your wifi connected devices. You should see your raspberry connecting with the hostname "ProjectAlice". Get the ip and ssh to your raspberry. Not that due to several reboots, it might fail if you try to connect while it is rebooting. Once connected, check what's going on by typing `tail -f ProjectAlice/var/logs/logs.log`
+**Pro-tip:** Just before powering up your raspberry, go to your router interface, usually on 192.168.1.1 (or 192.168.0.1) and check your wifi connected devices. You should see your raspberry connecting with the host name "ProjectAlice". Get the ip and ssh to your raspberry. Not that due to several reboots, it might fail if you try to connect while it is rebooting. Once connected, check what's going on by typing `tail -f ProjectAlice/var/logs/logs.log`
 
 ------------------
 
