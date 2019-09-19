@@ -50,6 +50,7 @@ mqttHost: localhost
 mqttPort: 1883
 snipsConsoleLogin:
 snipsConsolePassword:
+# Leave empty for you first install. If you are reinstalling, you will find this id on the snips console, in the assistant that was created by Alice
 snipsProjectId:
 
 # Your Snips registered nickname
