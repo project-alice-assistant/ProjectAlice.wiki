@@ -1,7 +1,7 @@
 ## What is Project Alice
-Project Alice is a smart home assistant completly based on [Snips](https://snips.ai) that is modular and extensible. Snips runs entirely offline and therefor **guarantees** your privacy.
+Project Alice is a smart home assistant completely based on [Snips](https://snips.ai) that is modular and extensible. Snips runs entirely offline and therefor **guarantees** your privacy.
 
-To go further we've built on top of Snips to propose some online alternatives and fallbacks, that are all disabled by default.
+To go further we've built on top of Snips to propose some online alternatives and fallback, that are all disabled by default.
 
 ## How does it work
 It works by simply installing Project Alice on your device. It was meant to run on a Raspberry Pi 3, but it runs on the second version as well. Our installer takes care of everything so you don't need to mess with drivers, packages, versions, pip, sudo, python or whatever.
