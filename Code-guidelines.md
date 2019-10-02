@@ -5,15 +5,20 @@ Yes, we will enforce it and won't accept Pull Requests that don't follow them! W
 - **We use tabs and not spaces for indentation**
 - We prefix private class variables with an underscore
 - We prefix private methods with an underscore
-- We use camelCase for variables, not underscoring: self._myVariableName
-- We use UPPER_CASE for class static vars or final vars: LIGHT_SPEED = 299792458
+- We use camelCase for variables, not underscoring:
+  - `self._myVariableName`
+- We use UPPER_CASE for class static vars or final vars:
+  - `LIGHT_SPEED = 299792458`
 - We use PascalCase for class names
 - We use 2 spaces around methods
 - We strong type method variables
-- We strong type method returns. Return '-> None' is not mandatory
+- We strong type method returns:
+  - Return '-> None' is not mandatory
 - We speak English
 - We use properties getters and setters, not getters and setters
 - We really care for anti patterns: https://docs.quantifiedcode.com/python-anti-patterns/
+- We use fstrings and dropped the usage of .format():
+  - `print(f'Hi! my name is {name}')`instead of `print('My name is {}'.format(name)`
 - Python 2 is dead
 - Init dictionaries and lists with dict() and list() and not with {} and []
 
