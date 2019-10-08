@@ -16,3 +16,7 @@ Yes it is free. It is published under GPLv3 which means you have to open source 
 
 ## Is this legal
 Yes, of course. We use different libraries that are open source as well. As Psycho has a very close relation with Snips, we made sure everything we did implement in Alice is respectful and approved by Snips.
+
+## Copyright
+Project Alice ships under GPLv3, it means you are free to use and redistribute our code but are not allowed to use any part of it under a closed license. Give the community back what you've been given!
+Regarding third party tools, scripts, material we use, I took care to mention original creators in files and respect their copyright. If something has slept under my supervision know that it was in no case intended and is the result of a mistake and I ask you to contact me directly to solve the issue asap.
