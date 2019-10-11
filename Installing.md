@@ -28,13 +28,13 @@ There are for now 2 install methods and the fastest is the image download + flas
 #                                              #
 ################################################
 #            DON'T CHANGE ME                   #
-version: 1.02
+version: 1.03
 ################################################
 
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to yes
 forceRewrite: no
 
-# By setting the next parameter to yes, Project Alice will also install all the required dependencies. Not required when downloading the preinstalled image!
+# By setting the next paramater to yes, ProjectAlice will also install all the required dependencies
 doGroundInstall: yes
 
 # Base configs
@@ -45,12 +45,16 @@ wifiCountryCode:
 deviceName: default
 soundPlaybackAndRecordEnabled: yes
 
+
 # Connection
 mqttHost: localhost
 mqttPort: 1883
+
+# Required to generate/train and download the assistant. We strongly suggest a new account
 snipsConsoleLogin:
 snipsConsolePassword:
-# Leave empty for you first install. If you are reinstalling, you will find this id on the snips console, in the assistant that was created by Alice
+
+# Leave empty if this is the first time you use ProjectAlice
 snipsProjectId:
 
 # Your Snips registered nickname
@@ -77,13 +81,13 @@ micChannels: 1
 # Whether to install Snips Led Control or not. SLC is the best way to manage your device leds if you have any
 useSLC: yes
 stayCompletlyOffline: no
-keepASROffline: no
-keepTTSOffline: no
+keepASROffline: yes
+keepTTSOffline: yes
 moduleAutoUpdate: yes
-webInterfaceActive: no
+webInterfaceActive: yes
 
 # You should leave this by default, but who knows
-newDeviceBroadcastPort: 12354 
+newDeviceBroadcastPort: 12354
 
 # Project Alice
 # 'en', 'fr' or 'de'. For more, we seek helpers ;-)
@@ -110,7 +114,7 @@ probabilityTreshold: 0.5
 shortReplies: no
 
 # If set to yes Alice will whisper instead of using short answers when you are sleeping. Currently only available with Amazon TTS
-whisperWhenSleeping: yes
+whisperWhenSleeping: no
 
 # Either 'snips' or 'google'
 asr: snips
@@ -118,8 +122,9 @@ asr: snips
 # Either 'pico', 'snips', 'mycroft', 'amazon' or 'google'
 tts: pico
 
-ttsType: male
-ttsVoice: en-US
+ttsType: female
+ttsVoice: Joanna
+ttsLanguage: en-US
 
 # Amazon Polly
 # https://docs.aws.amazon.com/en_us/general/latest/gr/rande.html
@@ -129,9 +134,13 @@ awsSecretKey:
 
 # Github - Github limits the api calls to 60 per hour unless you create a token (free) for your account
 # Github is used to keep your modules up to date and install new ones as well as updating Project Alice
-# This is not mandatory but strongly recommended https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line
+# This is not mendatory but strongly recommanded https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line
 githubUsername:
 githubToken:
+
+# !WARNING! You know what you are doing by changing the following to anything else than "master"!
+# This allows to to init ProjectAlice on any branches, even unstable ones
+updateChannel: master
 
 # Google
 # If you are using Google as ASR and/or TTS you need to create an account on their console and activate the API
