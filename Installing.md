@@ -1,4 +1,4 @@
-### WARNING --- This is an alpha release! It is subject to major changes and the target audience is people with some knowledge of their devices, coding and basic stuff! ---
+### WARNING --- This is an alpha release! It is subject to major changes and the target audience is people with some knowledge of their devices, coding, installing python modules and basic stuff! ---
 
 There are for now 2 install methods and the fastest is the image download + flashing. The other one is a manual download and install.
 
