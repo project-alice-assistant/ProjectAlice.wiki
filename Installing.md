@@ -39,6 +39,7 @@ version: 1.03
 forceRewrite: no
 
 # By setting the next paramater to yes, ProjectAlice will also install all the required dependencies
+# Leave to yes for first time install
 doGroundInstall: yes
 
 # Base configs
