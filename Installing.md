@@ -4,7 +4,7 @@ There are for now 2 install methods and the fastest is the image download + flas
 
 ### The Flashing method
 - Download our prefabricated Raspbian stretch image:
-   - [Direct download](http://alpha.projectalice.ch/)
+   - [Direct download](https://projectalice.ch/ProjectAliceImages/ProjectAlice-MainUnit-Stretch-shrunk-alpha3.zip)
    - MD5 Checksum: `72157c01d649b58d9c9daa8908c4bdca | 3'425'947'942 bytes`
  - This image has nothing more than Python 3.7 pre installed along with Project Alice and its dependencies
  - User is "pi" and password is "umbrella"
