@@ -5,14 +5,12 @@ There are for now 2 install methods and the fastest is the image download + flas
 ### The Flashing method
 - Download our prefabricated Raspbian stretch image:
    - [Direct download](http://alpha.projectalice.ch/)
-   - [OneDrive download (MS login required)](https://1drv.ms/u/s!AkxZ5JHbsoNZgfAL3BNh__DDkivgXA?e=uYADRH)
-   - [Download torrent](https://torrent.projectalice.ch/ProjectAlice-MainUnit-Stretch-shrunk-alpha2.zip.torrent)
-   - MD5 Checksum: `079D9538BB053F0AC06006B9D8A82F57 | 3'301'394'931 octets`
+   - MD5 Checksum: `72157c01d649b58d9c9daa8908c4bdca | 3'425'947'942 bytes`
  - This image has nothing more than Python 3.7 pre installed along with Project Alice and its dependencies
  - User is "pi" and password is "umbrella"
  - If you wonder what's installed: [Wiki](https://github.com/project-alice-powered-by-snips/ProjectAlice/wiki/What's-pre-installed)
 - Flash the image to your SD card
-- **do not place any wpa_supplicant.conf or ssh file in boot**
+- **do not place any wpa_supplicant.conf or ssh file in /boot**
 - Create a file on /boot, name it "ProjectAlice.yaml"
 - Paste the following content:
 
@@ -32,24 +30,23 @@ There are for now 2 install methods and the fastest is the image download + flas
 #                                              #
 ################################################
 #            DON'T CHANGE ME                   #
-version: 1.03
+version: 1.06
 ################################################
 
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to yes
 forceRewrite: no
 
-# By setting the next paramater to yes, ProjectAlice will also install all the required dependencies
-# Leave to yes for first time install
+# By setting the next parameter to yes, ProjectAlice will also install all the required dependencies
 doGroundInstall: yes
 
 # Base configs
+useWifi: yes
 wifiNetworkName:
 wifiWPAPass:
 wifiCountryCode:
 
 deviceName: default
 soundPlaybackAndRecordEnabled: yes
-
 
 # Connection
 mqttHost: localhost
@@ -85,11 +82,15 @@ micChannels: 1
 # System
 # Whether to install Snips Led Control or not. SLC is the best way to manage your device leds if you have any
 useSLC: yes
+
 stayCompletlyOffline: no
 keepASROffline: yes
 keepTTSOffline: yes
 moduleAutoUpdate: yes
 webInterfaceActive: yes
+
+# Use this to enable the module dev part on the interface
+webInterfaceDevMode: no
 
 # You should leave this by default, but who knows
 newDeviceBroadcastPort: 12354
