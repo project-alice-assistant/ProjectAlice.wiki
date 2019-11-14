@@ -7,7 +7,7 @@ There are for now 2 install methods and the fastest is the image download + flas
    - [Direct download - Europe](creating)
    - [Direct download - USA](na)
    - [Torrent download](https://torrent.projectalice.ch)
-   - MD5 Checksum: `72157c01d649b58d9c9daa8908c4bdca | 3'425'947'942 bytes`
+   - MD5 Checksum: `230F96344B8BF1DA1059E98EB862BBAD | 3'284'050'698 bytes`
  - This image has nothing more than Python 3.7 pre installed along with Project Alice and its dependencies
  - User is "pi" and password is "umbrella"
  - If you wonder what's installed: [Wiki](https://github.com/project-alice-powered-by-snips/ProjectAlice/wiki/What's-pre-installed)
