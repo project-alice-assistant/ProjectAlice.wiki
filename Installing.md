@@ -158,7 +158,6 @@ updateChannel: master
 googleServiceFile: {}
 
 ...
-
 ```
 
 - Configure it according to your informations and needs
