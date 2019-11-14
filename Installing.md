@@ -30,13 +30,13 @@ There are for now 2 install methods and the fastest is the image download + flas
 #                                              #
 ################################################
 #            DON'T CHANGE ME                   #
-version: 1.06
+version: 1.08
 ################################################
 
 # If you place this file into /boot after a first initialization it won't overwrite your settings unless you set this to yes
 forceRewrite: no
 
-# By setting the next parameter to yes, ProjectAlice will also install all the required dependencies
+# By setting the next paramater to yes, ProjectAlice will also install all the required dependencies
 doGroundInstall: yes
 
 # Base configs
@@ -51,6 +51,9 @@ soundPlaybackAndRecordEnabled: yes
 # Connection
 mqttHost: localhost
 mqttPort: 1883
+mqttUser:
+mqttPassword:
+mqttTLSFile:
 
 # Required to generate/train and download the assistant. We strongly suggest a new account
 snipsConsoleLogin:
@@ -114,7 +117,7 @@ enableDataStoring: yes
 autoPruneStoredData: 1000
 
 # If an intent returns less confidence score than this it will be considered as not understood
-probabilityTreshold: 0.5
+probabilityThreshold: 0.5
 
 # If set to yes Alice will only answer with shorter answers, when available
 shortReplies: no
@@ -155,6 +158,7 @@ updateChannel: master
 googleServiceFile: {}
 
 ...
+
 ```
 
 - Configure it according to your informations and needs
@@ -168,7 +172,7 @@ googleServiceFile: {}
 
 ### The Installer method
 
-This method has been long used but still requires some fixing and fiddling. It takes much more time especially because it needs to compile python 3.7.
+This method has been long used but still requires some fixing and fiddling. It takes much more time especially because it needs to compile python 3.7. **The installer wasn't updated for month, we are focusing on the image way to go!**
 
 - Flash your sd card with latest raspbian stretch lite. You don't need the desktop! Buster is not yet supported but shall soon
 - Setup the ssh and the wifi connection: https://www.raspberrypi.org/forums/viewtopic.php?t=191252
