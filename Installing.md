@@ -164,9 +164,7 @@ googleServiceFile: {}
 
 - Configure it according to your informations and needs
 - Save it, unplug your sd, plug it in your raspberry pi and power up your raspberry.
-- Alice should boot by herself and connect to your wifi, update, configure and start. This may take a while, so do not unplug until she has spoken to you! We haven't yet made a monitoring tool for advancement, but if it goes beyond 10 minutes, you may want to ssh to your raspberry and check what's going on in the Alice logs `tail -n 250 /home/pi/ProjectAlice/var/logs/logs.log`
-
-**Pro-tip:** Just before powering up your raspberry, go to your router interface, usually on 192.168.1.1 (or 192.168.0.1) and check your wifi connected devices. You should see your raspberry connecting with the host name "ProjectAlice". Get the ip and ssh to your raspberry. Not that due to several reboots, it might fail if you try to connect while it is rebooting. Once connected, check what's going on by typing `tail -f ProjectAlice/var/logs/logs.log`
+- Alice should boot by herself and connect to your wifi, update, configure and start. This may take a while, so do not unplug until she has spoken to you! If you haven enabled the interface, you can check what's going on by browsing to http://x.x.x.x:5000, replace with the Project Alice device's IP adress.
 
 ------------------
 
