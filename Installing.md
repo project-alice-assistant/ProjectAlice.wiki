@@ -6,7 +6,7 @@ There are for now 2 install methods and the fastest is the image download + flas
 - Download our prefabricated Raspbian stretch image:
    - [Direct download - Europe](creating)
    - [Direct download - USA](na)
-   - [Torrent download - USA](https://torrent.projectalice.ch)
+   - [Torrent download](https://torrent.projectalice.ch)
    - MD5 Checksum: `72157c01d649b58d9c9daa8908c4bdca | 3'425'947'942 bytes`
  - This image has nothing more than Python 3.7 pre installed along with Project Alice and its dependencies
  - User is "pi" and password is "umbrella"
