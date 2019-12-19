@@ -11,7 +11,12 @@ There are for now 2 install methods and the fastest is the image download + flas
  - If you wonder what's installed: [Wiki](https://github.com/project-alice-powered-by-snips/ProjectAlice/wiki/What's-pre-installed)
 - Flash the image to your SD card
 - **do not place any wpa_supplicant.conf or ssh file in /boot**
-- **Edit the file called "ProjectAlice.yaml" in the /boot partition**
+- **Copy the file called "ProjectAlice.yaml" in /home/pi/ProjectAlice to the /boot partition**
+- **Edit that file**
+```
+sudo cp ~/ProjectAlice/ProjectAlice.yaml /boot/ProjectAlice.yaml
+sudo nano /boot/ProjectAlice.yaml
+```
 - Configure it according to your informations and needs
 - Save it, unplug your sd, plug it in your raspberry pi and power it up.
 - Alice should boot by herself and connect to your wifi, update, configure and start. This may take a while, so do not unplug until she has spoken to you! If you haven enabled the interface, you can check what's going on by browsing to http://x.x.x.x:5000, replace with the Project Alice device's IP adress.
